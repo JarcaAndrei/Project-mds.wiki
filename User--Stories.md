@@ -18,5 +18,4 @@
    Rating: 3.5 / 5
 10. Nu imi place deloc, simt ca mi-am pierdut timpul cu acest joc de amatori. Nu recomand!!!!!  
    Rating: 1 / 5
-11. Super cool! Imi aduce aminte de jocurile copilariei :D 
-   Rating: 5/5
+11. Super cool! Imi aduce aminte de jocurile copilariei :D  Rating: 5/5
