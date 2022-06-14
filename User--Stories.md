@@ -1,4 +1,4 @@
-1. Un joc foarte interesant, fiind in versiunea alpha. Pe viitor, as sugera sa fie concepute mai multe nivele.
+1. Un joc foarte interesant, fiind in versiunea alpha. Pe viitor, as sugera sa fie concepute mai multe nivele.  
    Rating: 4 / 5
 2. Caracterul si animatiile acestuia sunt cele care ies in evidenta in acest joc. In rest, este un joc simplu 2D Platformer, dar pot spune ca are potential.
    Rating: 3.5 / 5
